@@ -1,0 +1,4 @@
+Model,TN,FP,FN,TP
+Majority baseline,651,0,606,0
+Logistic regression,366,285,224,382
+Decision tree,389,262,268,338
