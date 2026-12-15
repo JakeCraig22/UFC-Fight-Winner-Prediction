@@ -3,36 +3,6 @@
 An analysis of UFC fight outcomes using pre-fight statistics, fighter ratings,
 market odds, short-notice replacements, and missed weigh-ins.
 
-Open [ufc_predictions.ipynb](ufc_predictions.ipynb) to view the analysis and saved
-charts. The [project report](Project%20Report.pdf) is also included.
-
-The latest model correctly picked 318 of 450 later evaluation fights (70.67%).
-These are retrospective results; validation and later evaluation groups were
-examined during development.
-
-## Run locally
-
-Use Python 3.11 or later. From the project folder:
-
-```sh
-python -m pip install -r requirements.txt
-python -m notebook ufc_predictions.ipynb
-```
-
-The `cleaned/` folder includes the data and results needed to run the notebook
-without rebuilding the analysis.
-
-To download the source data and rebuild all features, splits, model results, and
-the decision tree diagram:
-
-```sh
-python run_analysis.py
-```
-
-Rebuilding requires internet access and Git. The scripts download source data
-from Kaggle and GitHub and cache external odds data and calendar history outside
-the project folder. Rebuilding replaces the generated files in `cleaned/`.
-
 ## Project files
 
 - `clean_ufc.py`, `build_features.py`, and `split_data.py` prepare the original data.
